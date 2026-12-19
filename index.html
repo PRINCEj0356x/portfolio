@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prince Jha — Full-Stack Web Developer</title>
+  <meta name="description" content="Freelance Full-Stack Web Developer building fast business websites, custom dashboards, and web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Prince<span class="accent">.dev</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode" title="Switch Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Start a Project</a>
+
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Toggle Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="status-badge reveal">
+          <span class="pulse-dot"></span>
+          Available for freelance projects
+        </div>
+
+        <h1 class="hero-title reveal">
+          I build fast websites &amp; web apps that turn visitors into <span class="gradient-text">paying customers.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Full-stack developer based in Delhi helping businesses, clinics, coaching institutes, and startups launch modern websites, booking portals, and custom dashboards—delivered on fixed timelines.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+          <a href="#work" class="btn btn-secondary">View Live Demos</a>
+        </div>
+
+        <div class="tech-strip reveal">
+          <span class="tech-label">Core Stack:</span>
+          <div class="tech-pills">
+            <span>React</span>
+            <span>Tailwind CSS</span>
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MongoDB</span>
+            <span>MySQL</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Services</span>
+          <h2>Clear deliverables. Fixed pricing.</h2>
+          <p>No bloated agency retainers—pick the exact build your business needs.</p>
+        </div>
+
+        <div class="cards-grid services-grid">
+          <!-- Service 1 -->
+          <article class="card reveal">
+            <div class="card-icon">01</div>
+            <h3>Business Websites &amp; Landing Pages</h3>
+            <p>Mobile-first, fast-loading websites designed to convert Google Maps and social media traffic into WhatsApp inquiries and calls.</p>
+            <ul class="feature-list">
+              <li>Custom responsive design (mobile + desktop)</li>
+              <li>WhatsApp &amp; Google Maps lead integration</li>
+              <li>Basic SEO &amp; fast mobile load speeds</li>
+            </ul>
+            <div class="price-tag">Starting at <strong>₹8,000</strong> • 5–7 days</div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="card card-featured reveal">
+            <div class="popular-badge">Most Requested</div>
+            <div class="card-icon">02</div>
+            <h3>Full-Stack Web Apps &amp; Portals</h3>
+            <p>Custom backend-powered platforms built with Node.js, Express, and MongoDB/MySQL to automate your daily operations.</p>
+            <ul class="feature-list">
+              <li>Appointment booking or student/client portals</li>
+              <li>Secure Admin Dashboard &amp; login system</li>
+              <li>Cloud database &amp; deployment included</li>
+            </ul>
+            <div class="price-tag">Starting at <strong>₹18,000</strong> • 2–3 weeks</div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="card reveal">
+            <div class="card-icon">03</div>
+            <h3>Website Redesign &amp; Integrations</h3>
+            <p>Upgrade an outdated website or add missing functionality without rebuilding everything from scratch.</p>
+            <ul class="feature-list">
+              <li>Modern UI refresh &amp; mobile layout fixes</li>
+              <li>Razorpay / UPI payment &amp; form integrations</li>
+              <li>Bug fixes &amp; performance optimization</li>
+            </ul>
+            <div class="price-tag">Starting at <strong>₹5,000</strong> • 3–5 days</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work / Demos Section -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Work</span>
+          <h2>Recent builds &amp; live demos</h2>
+          <p>Interactive projects built to demonstrate speed, clean UI, and real backend functionality.</p>
+        </div>
+
+        <div class="cards-grid work-grid">
+          <!-- Demo #1: Restaurant -->
+          <article class="project-card reveal">
+            <div class="project-preview preview-1">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mockup-pill">DEMO #1 • FRONTEND</div>
+                <h4>Saffron &amp; Ember</h4>
+                <p>Restaurant menu filters, live cart &amp; table booking UI</p>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>React</span>
+                <span>Tailwind CSS</span>
+                <span>Vercel</span>
+              </div>
+              <h3>Saffron &amp; Ember — Restaurant Website</h3>
+              <p>Mobile-first fine-dining website featuring interactive menu category filters, a live floating cart bar, and a streamlined table booking flow.</p>
+              <div class="project-links">
+                <a href="https://demo1-restaurant-jet.vercel.app" target="_blank" rel="noopener noreferrer" class="text-link">Live Demo →</a>
+                <a href="https://github.com/PRINCEj0356x/demo1_restaurant" target="_blank" rel="noopener noreferrer" class="text-link muted-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Demo #2: Full-Stack Clinic -->
+          <article class="project-card reveal">
+            <div class="project-preview preview-2">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mockup-pill">DEMO #2 • FULL-STACK</div>
+                <h4>Aura Dental Studio</h4>
+                <p>Live slot locking + PIN-protected Doctor Dashboard</p>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB Atlas</span>
+              </div>
+              <h3>Aura Dental Studio — Clinic Booking App</h3>
+              <p>End-to-end appointment platform with live database slot locking to prevent double bookings, paired with an admin dashboard to confirm, complete, or cancel visits.</p>
+              <div class="demo-note">Doctor Portal Demo PIN: <strong>1234</strong></div>
+              <div class="project-links">
+                <a href="https://demo2-clinic-coral.vercel.app" target="_blank" rel="noopener noreferrer" class="text-link">Live Demo →</a>
+                <a href="https://github.com/PRINCEj0356x/demo2_clinic" target="_blank" rel="noopener noreferrer" class="text-link muted-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">How It Works</span>
+          <h2>Simple, zero-stress workflow</h2>
+          <p>You know what is being built, when it ships, and exactly what it costs.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3>15-Min Discovery</h3>
+            <p>Share your goal on WhatsApp or a quick call. I send back a clear 1-page scope and fixed quote within 24 hours.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3>Build &amp; Live Previews</h3>
+            <p>50% upfront kicks off development. You get a private live preview link every 2–3 days to test on your own phone.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3>Launch &amp; Handover</h3>
+            <p>After your final approval and remaining 50% payment, I connect your domain, deploy live, and hand over full access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Start a Project</span>
+          <h2>Have an idea or need a website refresh?</h2>
+          <p>Send a quick message with what you want to build. I usually reply within a few hours.</p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="copy-row">
+                <strong id="displayEmail">princejha3458@gmail.com</strong>
+                <button type="button" class="copy-btn" id="copyEmailBtn">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Direct WhatsApp</span>
+              <a href="#" id="whatsappDirectLink" target="_blank" rel="noopener noreferrer" class="text-link">
+                Message on WhatsApp →
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <strong>New Delhi, India (Working remotely worldwide)</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inquiry Form (Opens pre-filled WhatsApp message automatically) -->
+        <form class="contact-form card reveal" id="projectForm">
+          <h3>Request a Quick Quote</h3>
+
+          <div class="form-group">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" placeholder="e.g., Rahul Sharma" required />
+          </div>
+
+          <div class="form-group">
+            <label for="projectType">What do you need?</label>
+            <select id="projectType" required>
+              <option value="Business Website / Landing Page">Business Website / Landing Page</option>
+              <option value="Full-Stack Web App / Dashboard">Full-Stack Web App / Dashboard</option>
+              <option value="Website Redesign / Bug Fixes">Website Redesign / Bug Fixes</option>
+              <option value="Other Custom Project">Other Custom Project</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="budgetRange">Estimated Budget</label>
+            <select id="budgetRange" required>
+              <option value="₹5,000 – ₹10,000">₹5,000 – ₹10,000</option>
+              <option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option>
+              <option value="₹25,000+">₹25,000+</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="projectDetails">Brief Project Details</label>
+            <textarea id="projectDetails" rows="4" placeholder="Tell me about your business, pages/features needed, and target timeline..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send via WhatsApp →</button>
+          <p class="form-note">No spam. Opens your message directly in WhatsApp (or email fallback).</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="currentYear"></span> Prince Jha. Built with clean code.</p>
+      <div class="social-links">
+        <a href="#" id="githubLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#" id="linkedinLink" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#" id="emailFooterLink">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
